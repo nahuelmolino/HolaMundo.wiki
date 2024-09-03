@@ -3,9 +3,9 @@
 
 ## [Ver Repositorio](https://github.com/nahuelmolino/HolaMundo)
 
-* [Readme.md](https://github.com/nahuelmolino/HolaMundo/blob/main/README.md)
+ * [Readme.md](https://github.com/nahuelmolino/HolaMundo/blob/main/README.md)
 
-* [ejercicios.md](https://github.com/nahuelmolino/HolaMundo/blob/main/ejercicios.md)
+ * [ejercicios.md](https://github.com/nahuelmolino/HolaMundo/blob/main/ejercicios.md)
 
 ## Documentos en uso:
 1. Puedes clonar el repositorio para realizar modificaciones 
